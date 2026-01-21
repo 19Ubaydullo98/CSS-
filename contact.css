@@ -1,0 +1,49 @@
+
+.contact{
+    padding: 6.25rem 1.25;
+}
+textarea, input{
+    padding: 0.875rem;
+    padding-left: 18px;
+    margin-top: 0.625rem;
+    margin-bottom: 0.625rem;
+    width: 100%;
+    border: 1px solid #f0e9ff;
+    border-radius: 5px ;
+    font-size: 0.81rem;
+    color: #797979;
+
+}
+textarea:focus,
+input:focus{
+    outline: 0;
+    box-shadow: none;
+}
+.half_row{
+    width: 50%;
+    float: left;
+    box-sizing: border-box;
+}
+.contact__name{
+    padding-right: 1.875rem;
+}
+.contact__email{
+    padding-left: 1.875rem;
+   
+}
+.contact__send{
+    margin-top: 1.875rem;
+}
+
+.box{
+    width: 70%;
+    height: 5rem;
+    background-color: blue;
+    margin-left: 15%;
+}
+
+@media only screen  and (max-width: 600px)  {
+    .box{
+        background-color: green;
+    }
+}

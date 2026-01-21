@@ -1,0 +1,122 @@
+/*Core styles*/
+body{
+    font-family: sans-serif;
+}
+.container{
+    width: 1000px;
+    margin:0 auto;
+}   
+.to-uppercase{
+    text-transform:uppercase;
+}
+.clearfix{
+    clear: both;
+}
+
+/* Main header styles*/ /* Main header styles*/ /* Main header styles*/ /* Main header styles*/
+
+
+.main-header{
+    
+    position: fixed;
+    top:0;
+    width: 100%;
+    left: 0;
+    background-color:white;
+    box-shadow:0px 3px 16px 0px rgb(0 0 0 / 10%);
+    z-index: 10;
+
+}
+.header-banner{
+    background: url(../images%20folder/photo_2024-07-17_11-50-18.jpg) no-repeat top center;
+    background-position: center;
+    background-size: cover;
+    min-height: 890px;
+}
+.main-header__brand{
+    display:inline-block;
+    vertical-align: middle;
+    
+}
+.main-header__brand img{
+    width: 64px;
+}
+.main-navigation{
+    display: inline-block;
+   
+    
+}
+.main-navigation__item{
+    display: inline-block;
+    padding: 0.625rem;
+}
+.main-navigation__item a{
+    color: #05364d;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    font-weight: 500;
+    font-family: sans-serif;
+    
+}
+.main-navigation__item a:hover{
+    color: #efb6df;
+    position: relative;
+    top:5px;
+    right:5px;
+}
+
+.main-navigation__item.active a{
+    color: #efb6df;
+}
+
+/* Footer section styeles*/ 
+.footer__section{
+    padding:6rem;
+    background-color: #021017;
+    text-align: center;
+    margin-top: 50px;
+}
+.footer__brand img{
+    width: 6rem;
+    height: 6rem;
+}
+.footer__navigation-items{
+    margin-bottom: 3rem;
+}
+.footer__navigation-item{
+    display: inline-block;
+    padding: 0 10px;
+}
+.footer__navigation-item a{
+    color: white;
+    text-decoration: none;
+}
+.footer__social{
+    display: inline-block;
+    width: 2.8rem;
+    height: 2.8rem;
+    line-height: 2.8rem;
+    text-align: center;
+    background-color: white;
+    border-radius: 2.25rem;
+    color: #05364d;
+    font-size: 1rem;
+    margin-right: 12px;
+    text-decoration: none;
+}
+.footer__social:hover{
+    background: linear-gradient(90deg, #1345e6, #ed239f 100%);
+}
+.footer__text{
+      color: #797979;
+}
+
+@media only screen and (max-width: 767px) {
+    .container{
+        width: 96%;
+    }
+    .main-navigation{
+        display: none;
+    }
+}
